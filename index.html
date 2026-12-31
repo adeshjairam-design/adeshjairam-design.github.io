@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Adesh Jairam | Mechanical Engineering Portfolio</title>
-<meta name="claude:search" content="A one-page engineering portfolio in a minimal single-column layout on a paper-gray background with Times New Roman type. It shows one completed building energy modeling project with results and a chart, plus skills and contact details. Similar to a student resume site.">
+<meta name="claude:search" content="A one-page engineering portfolio in a minimal single-column layout on a paper-gray background with Times New Roman type. It shows two completed projects (a Revit HVAC and sprinkler design with a 3D view, and a building energy model with a chart), plus skills and contact details. Similar to a student resume site.">
 <meta name="description" content="Adesh Jairam, mechanical engineering student at NYU Tandon. Projects in building energy modeling, Local Law 97, MEP design and fire protection using New York City data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -105,6 +105,23 @@ footer .wrap{padding-block:40px 56px;font-size:.85rem;color:var(--muted);border-
     <ul class="projects">
 
       <li><details open>
+        <summary><span class="code">M-01</span><span class="t">HVAC + sprinkler design in Revit</span><span class="status done">Complete</span>
+          <span class="one">Fan coil HVAC and an NFPA 13 sprinkler system for a floor of the same building, sized from the EN-01 energy model, hydraulically calculated and clash-checked.</span></summary>
+        <div class="more">
+          <p>I designed Level 5 of 151 W 30th St (75 × 95 ft) in Revit 2027, using the all-electric retrofit from EN-01: ducted DX fan coils with a dedicated outdoor air unit. Every element, from the column grid to the drawing sheets, was placed by Python scripts (pyRevit), so the model can be rebuilt from scratch.</p>
+          <ul class="results">
+            <li><b>HVAC:</b> 5 DX fan coils delivering 5,271 cfm to 20 diffusers, sized from EN-01 zone loads; ducts sized by equal friction (0.08 in. w.g./100 ft, max 744 fpm) and held to 8 in. deep under the girders.</li>
+            <li><b>Sprinklers:</b> 35 K5.6 heads to NFPA 13 light hazard (204 sf per head) on a center-fed tree.</li>
+            <li><b>Hydraulics:</b> a Python Hazen-Williams calc gives 174 gpm + 100 gpm hose at 62.5 psi against 71.7 psi available. The first 2-1/2 in. main left only +3.3 psi, so I upsized it to 3 in. for +9.2 psi.</li>
+            <li><b>Coordination:</b> a scripted clash check found 26 duct, pipe and column conflicts; four design changes brought it to 0.</li>
+          </ul>
+          <figure><img src="m01_3d.jpg" alt="Shaded 3D view of the floor's supply ductwork in blue and sprinkler piping in black above the ceiling." width="1400" height="879"><figcaption>3D coordination view: five supply duct systems and the wet sprinkler system above the 8'-6" ceiling.</figcaption></figure>
+          <div class="links"><a href="https://github.com/adeshjairam-design/nyc-office-mep-fp-design">Code and model on GitHub</a><a href="https://github.com/adeshjairam-design/nyc-office-mep-fp-design/blob/main/report/M-01_HVAC_Sprinkler_Design_Report.pdf">Report (PDF)</a><a href="https://github.com/adeshjairam-design/nyc-office-mep-fp-design/blob/main/drawings/M-01_Drawing_Set.pdf">Drawings (PDF)</a></div>
+          <span class="tools">Revit 2027 · pyRevit (Python) · NFPA 13 · ASHRAE 62.1 · Git</span>
+        </div>
+      </details></li>
+
+      <li><details>
         <summary><span class="code">EN-01</span><span class="t">Energy model + Local Law 97 compliance</span><span class="status done">Complete</span>
           <span class="one">A calibrated EnergyPlus model of a 1912, 12-story Manhattan office, and a retrofit path that meets its carbon limits through 2034.</span></summary>
         <div class="more">
@@ -128,8 +145,8 @@ footer .wrap{padding-block:40px 56px;font-size:.85rem;color:var(--muted);border-
   <section id="skills">
     <span class="label">Skills</span>
     <dl class="skills">
-      <dt>Used</dt><dd>EnergyPlus, OpenStudio, Python (pandas, OpenStudio SDK), SolidWorks, OpenFAST, FDS, PyroSim, MATLAB, Arduino, Git</dd>
-      <dt>Learning</dt><dd>Revit, Ansys Fluent</dd>
+      <dt>Used</dt><dd>Revit (MEP), pyRevit, EnergyPlus, OpenStudio, Python (pandas, OpenStudio SDK), SolidWorks, OpenFAST, FDS, PyroSim, MATLAB, Arduino, Git</dd>
+      <dt>Learning</dt><dd>Ansys Fluent</dd>
       <dt>Coursework</dt><dd>Thermodynamics, Fluid Mechanics, Engineering Design Methods, Probability &amp; Statistics, Measurement Systems, Linear Algebra and Differential Equations, Calculus III</dd>
     </dl>
   </section>
