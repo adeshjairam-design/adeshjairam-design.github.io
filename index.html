@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adesh Jairam | Mechanical Engineering Portfolio</title>
+<meta name="claude:search" content="A one-page engineering portfolio in a minimal single-column layout on a paper-gray background with Times New Roman type. It shows one completed building energy modeling project with results and a chart, plus research, skills and contact details. Similar to a student resume site.">
+<meta name="description" content="Adesh Jairam, mechanical engineering student at NYU Tandon. Projects in building energy modeling, Local Law 97, MEP design and fire protection using New York City data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{
+  --bg:#EBEAE6; --fg:#1A1F24; --muted:#575D63; --rule:#D3D1CB; --accent:#B32D1A; --amber:#7A4F00;
+  --body:"Times New Roman",Times,"Tinos",serif;
+  --mono:"Times New Roman",Times,"Tinos",serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");color:var(--fg);font-family:var(--body);font-size:1.1875rem;line-height:1.6}
+a{color:var(--fg);text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+p,h1,h2,h3,ol,ul{margin:0}
+.wrap{max-width:720px;margin:0 auto;padding-left:16px;padding-right:16px}
+
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;padding-block:28px}
+header .name{font-weight:600;text-decoration:none}
+header nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.95rem}
+header nav a{color:var(--muted);text-decoration:none}
+header nav a:hover{color:var(--fg)}
+
+.intro{padding-block:72px 64px;display:flex;flex-direction:column;gap:18px}
+.intro h1{font-size:clamp(1.9rem,4.6vw,2.6rem);font-weight:700;line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+.intro p{color:var(--muted);max-width:34em}
+.facts{font-family:var(--mono);font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 18px}
+
+section{padding-block:40px;border-top:1px solid var(--rule)}
+.label{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;display:block}
+
+.projects{list-style:none;padding:0}
+.projects details{border-bottom:1px solid var(--rule)}
+.projects li:first-child details{border-top:1px solid var(--rule)}
+.projects summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:4.2rem minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding-block:16px}
+.projects summary::-webkit-details-marker{display:none}
+.projects summary:hover .t{color:var(--accent)}
+.code{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.t{font-weight:600}
+.one{grid-column:2;color:var(--muted);font-size:.95rem;line-height:1.5}
+.status{font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.status.live{color:var(--amber)}
+.status.live::before{content:"● ";}
+.status.done{color:var(--accent)}
+.results{list-style:none;padding:0;display:flex;flex-direction:column;gap:6px}
+.results b{font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem}
+.more{padding:0 0 22px 0;margin-left:calc(4.2rem + 16px);display:flex;flex-direction:column;gap:10px;font-size:.97rem}
+.more ol{padding-left:1.2em;display:flex;flex-direction:column;gap:4px}
+.more .tools{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+figure{margin:6px 0}figure img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--rule)}figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}
+
+.entries{display:flex;flex-direction:column;gap:22px}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}
+.entry .when{font-family:var(--mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+.entry p{grid-column:1 / -1;color:var(--muted);font-size:.97rem}
+.entry h3{font-size:1rem;font-weight:600}
+
+.skills{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:10px 20px;font-size:.97rem}
+.skills dt{color:var(--muted)}
+.skills dd{margin:0}
+
+.contact{display:grid;grid-template-columns:6rem minmax(0,1fr);gap:8px 20px;font-size:.97rem}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0}
+
+footer .wrap{padding-block:40px 56px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule)}
+@media (max-width:560px){
+  .projects summary{grid-template-columns:minmax(0,1fr) auto}
+  .code{grid-column:1 / -1}
+  .one{grid-column:1 / -1}
+  .more{margin-left:0}
+  .skills,.contact{grid-template-columns:minmax(0,1fr);gap:2px 0}
+  .skills dd,.contact dd{margin-bottom:10px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">Adesh Jairam</a>
+    <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="intro">
+    <h1>Mechanical engineering student designing safer, cleaner city buildings.</h1>
+    <p>I work on fire protection, building energy and MEP design, using real New York City data.</p>
+    <div class="facts"><span>NYU Tandon · BS ME</span><span>Minors: Math, Sustainable Urban Environments</span><span>May 2028</span><span>Queens, NY</span></div>
+  </div>
+
+  <section id="projects">
+    <span class="label">Projects</span>
+    <ul class="projects">
+
+      <li><details open>
+        <summary><span class="code">EN-01</span><span class="t">Energy model + Local Law 97 compliance</span><span class="status done">Complete</span>
+          <span class="one">A calibrated EnergyPlus model of a 1912, 12-story Manhattan office, and a retrofit path that meets its carbon limits through 2034.</span></summary>
+        <div class="more">
+          <p>151 W 30th St (85,517 sq ft, gas steam heat) is already over its 2024–29 Local Law 97 limit. I picked it from 482 offices in NYC's benchmarking data, surveyed it from public records, built a 36-zone model by script, and calibrated it to 2025 monthly bills on actual 2025 weather.</p>
+          <ul class="results">
+            <li><b>Calibration:</b> electricity NMBE −3.8%, CV(RMSE) 5.7% (meets ASHRAE Guideline 14); gas annual bias −0.04%.</li>
+            <li><b>Baseline penalty:</b> about $71,000/yr now and $79,000/yr from 2030.</li>
+            <li><b>Key finding:</b> an unexplained 198 kW load runs 24/7. Halving it removes 92% of today's penalty with no construction.</li>
+            <li><b>Result:</b> of 12 simulated scenarios, only an all-electric package (base load −60%, LED, windows and air sealing, cold-climate heat pumps, electric hot water) meets both limits: 218 t against a 2030 limit of 230 t, with site EUI down 56%.</li>
+          </ul>
+          <figure><img src="ll97_scenarios.png" alt="Bar chart of annual LL97 emissions for ten retrofit scenarios under 2024-29 and 2030-34 coefficients; only the all-electric scenario falls below both limits." width="1584" height="682"><figcaption>Annual emissions by scenario. Dashed lines are the 2024–29 and 2030–34 limits.</figcaption></figure>
+          <div class="links"><a href="https://github.com/adeshjairam-design/nyc-ll97-energy-model">Code and model on GitHub</a><a href="https://github.com/adeshjairam-design/nyc-ll97-energy-model/blob/main/report/EN-01_LL97_Energy_Model_Report.pdf">Report (PDF)</a></div>
+          <span class="tools">EnergyPlus · OpenStudio · Python · NYC Open Data · NOAA GHCNh</span>
+        </div>
+      </details></li>
+
+    </ul>
+    
+  </section>
+
+  <section id="research">
+    <span class="label">Research</span>
+    <div class="entries">
+      <div class="entry">
+        <h3>VIP: Offshore Wind Platforms &amp; Research</h3><span class="when">Jan 2026 – present</span>
+        <p>Undergraduate researcher. Simulate the coupled aero-hydro-servo-elastic response of floating offshore wind turbines in OpenFAST, evaluating platform motion and tower loads, and model floating platform components in SolidWorks for simulation and prototype fabrication.</p>
+      </div>
+      <div class="entry">
+        <h3>Ignyte Lab, NYU Tandon</h3><span class="when">May – Aug 2026</span>
+        <p>Volunteer research assistant on a physics-informed machine learning project modeling fire behavior in spacecraft low-gravity environments. Simulated combustion under microgravity in FDS (Fire Dynamics Simulator), building and configuring cases in PyroSim.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <span class="label">Skills</span>
+    <dl class="skills">
+      <dt>Used</dt><dd>EnergyPlus, OpenStudio, Python (pandas, OpenStudio SDK), SolidWorks, OpenFAST, FDS, PyroSim, MATLAB, Arduino, Git</dd>
+      <dt>Learning</dt><dd>Revit, Ansys Fluent</dd>
+      <dt>Coursework</dt><dd>Thermodynamics, Fluid Mechanics, Engineering Design Methods, Probability &amp; Statistics, Measurement Systems, Linear Algebra and Differential Equations, Calculus III</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <span class="label">Contact</span>
+    <p style="margin-bottom:18px">Looking for a summer 2027 internship in MEP, fire protection or energy in New York City.</p>
+    <dl class="contact">
+      <dt>Email</dt><dd><a href="mailto:apj9343@nyu.edu">apj9343@nyu.edu</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/adesh-jairam">linkedin.com/in/adesh-jairam</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/adeshjairam-design">github.com/adeshjairam-design</a></dd>
+      <dt>Resume</dt><dd><a href="resume.pdf">Resume (PDF)</a></dd>
+    </dl>
+  </section>
+</main>
+
+<footer><div class="wrap">Adesh Jairam · 2026</div></footer>
+
+</body>
+</html>
